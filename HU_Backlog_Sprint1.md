@@ -10,20 +10,26 @@
 </tr>
 <tr>
 <td>
-<a href="">HU01</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_01">HU01</a>
 </td>
 <td>Consultar catalogo albumes</td>
-<td></td>
-<td></td>
+<td>
+</td>
+<td>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu01">TareasHU01</a>
+</td>
 <td>1</td>
 </tr>
 <tr>
 <td>
-<a href="">HU07</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_07">HU07</a>
 </td>
 <td>Crear Album</td>
-<td></td>
-<td></td>
+<td>
+</td>
+<td>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu07">TareasHU07</a>
+</td>
 <td>1</td>
 </tr>
 </table>

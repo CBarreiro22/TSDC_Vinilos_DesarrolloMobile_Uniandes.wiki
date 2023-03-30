@@ -10,29 +10,37 @@
 </tr>
 <tr>
 <td>
-<a href="">HU04</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_04">HU04</a>
 </td>
 <td>Consultar la informacion detallada del artista</td>
-<td></td>
-<td></td>
+<td>
+</td>
+<td>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu04">TareasHU04</a>
+</td>
 <td>3</td>
 </tr>
 <tr>
 <td>
-<a href="">HU13</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_13">HU13</a>
 </td>
 <td>Crear premios</td>
-<td></td>
-<td></td>
+<td>
+</td>
+<td>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu13">TareasHU13</a>
+</td>
 <td>3</td>
 </tr>
 <tr>
 <td>
-<a href="">HU14</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_14">HU14</a>
 </td>
 <td>Agregar premios a un artista</td>
 <td></td>
-<td></td>
+<td>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu14">TareasHU14</a>
+</td>
 <td>3</td>
 </tr>
 </table>
