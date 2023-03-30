@@ -21,7 +21,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU07</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_07">HU07</a>
 </td>
 <td>Crear Album</td>
 <td></td>
@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU02</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_02">HU02</a>
 </td>
 <td>Consultar información detallada de un álbum</td>
 <td></td>
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU03</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_03">HU03</a>
 </td>
 <td>Consultar el listado de Artistas</td>
 <td></td>
@@ -54,7 +54,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU10</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_10">HU10</a>
 </td>
 <td>Agregar artistas favoritos</td>
 <td></td>
@@ -65,7 +65,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU04</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_04">HU04</a>
 </td>
 <td>Consultar la informacion detallada del artista</td>
 <td></td>
@@ -76,7 +76,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU13</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_13">HU13</a>
 </td>
 <td>Crear premios</td>
 <td></td>
@@ -87,7 +87,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU14</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_14">HU14</a>
 </td>
 <td>Agregar premios a un artista</td>
 <td></td>
