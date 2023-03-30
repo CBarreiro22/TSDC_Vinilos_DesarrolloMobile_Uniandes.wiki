@@ -2,6 +2,7 @@
 * [Integrantes]()
 # Inception
 * [Contrato de equipo](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Acuerdo-y-reuniones)
+* [Listado HU]()
 # Sprint1
 # Sprint2
 # Sprint3
