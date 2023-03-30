@@ -15,7 +15,7 @@
 <td>Consultar catalogo albumes</td>
 <td></td>
 <td>
-<a href="">TareasHU01</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu01">TareasHU01</a>
 </td>
 <td>1</td>
 </tr>
@@ -26,7 +26,7 @@
 <td>Crear Album</td>
 <td></td>
 <td>
-<a href="">TareasHU07</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu07">TareasHU07</a>
 </td>
 <td>1</td>
 </tr>
@@ -37,7 +37,7 @@
 <td>Consultar información detallada de un álbum</td>
 <td></td>
 <td>
-<a href="">TareasHU02</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu02">TareasHU02</a>
 </td>
 <td>2</td>
 </tr>
@@ -48,7 +48,7 @@
 <td>Consultar el listado de Artistas</td>
 <td></td>
 <td>
-<a href="">TareasHU03</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu03">TareasHU03</a>
 </td>
 <td>2</td>
 </tr>
@@ -59,7 +59,7 @@
 <td>Agregar artistas favoritos</td>
 <td></td>
 <td>
-<a href="">TareasHU10</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu10">TareasHU10</a>
 </td>
 <td>2</td>
 </tr>
@@ -70,7 +70,7 @@
 <td>Consultar la informacion detallada del artista</td>
 <td></td>
 <td>
-<a href="">TareasHU04</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu04">TareasHU04</a>
 </td>
 <td>3</td>
 </tr>
@@ -81,7 +81,7 @@
 <td>Crear premios</td>
 <td></td>
 <td>
-<a href="">TareasHU13</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu13">TareasHU13</a>
 </td>
 <td>3</td>
 </tr>
@@ -92,7 +92,7 @@
 <td>Agregar premios a un artista</td>
 <td></td>
 <td>
-<a href="">TareasHU14</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu14">TareasHU14</a>
 </td>
 <td>3</td>
 </tr>
