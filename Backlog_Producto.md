@@ -1,8 +1,8 @@
 # Baclog del producto
 
-<table>
+<table align="center">
 <tr align="center">
-<th>Identificado</th>
+<th>Identificador</th>
 <th>Nombre</th>
 <th>PHU</th>
 <th>Tareas</th>
