@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td>
-<a href="">HU01</a>
+<a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_01">HU01</a>
 </td>
 <td>Consultar catalogo albumes</td>
 <td></td>
