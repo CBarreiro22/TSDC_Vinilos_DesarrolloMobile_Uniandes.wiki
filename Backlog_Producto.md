@@ -14,6 +14,7 @@
 </td>
 <td>Consultar catalogo albumes</td>
 <td></td>
+<td></td>
 <td>1</td>
 </tr>
 <tr>
@@ -21,6 +22,7 @@
 <a href="">HU07</a>
 </td>
 <td>Crear Album</td>
+<td></td>
 <td></td>
 <td>1</td>
 </tr>
@@ -30,6 +32,7 @@
 </td>
 <td>Consultar información detallada de un álbum</td>
 <td></td>
+<td></td>
 <td>2</td>
 </tr>
 <tr>
@@ -37,6 +40,7 @@
 <a href="">HU03</a>
 </td>
 <td>Consultar el listado de Artistas</td>
+<td></td>
 <td></td>
 <td>2</td>
 </tr>
@@ -46,6 +50,7 @@
 </td>
 <td>Agregar artistas favoritos</td>
 <td></td>
+<td></td>
 <td>2</td>
 </tr>
 <tr>
@@ -53,6 +58,7 @@
 <a href="">HU04</a>
 </td>
 <td>Consultar la informacion detallada del artista</td>
+<td></td>
 <td></td>
 <td>3</td>
 </tr>
@@ -62,6 +68,7 @@
 </td>
 <td>Crear premios</td>
 <td></td>
+<td></td>
 <td>3</td>
 </tr>
 <tr>
@@ -69,6 +76,7 @@
 <a href="">HU14</a>
 </td>
 <td>Agregar premios a un artista</td>
+<td></td>
 <td></td>
 <td>3</td>
 </tr>
