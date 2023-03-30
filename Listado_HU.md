@@ -2,7 +2,7 @@
 
 | Identificador                  | Nombre                      | Descripcion                             |  Responsable                |
 | ------------------------------ | --------------------------- | ------------------------------- |------------------------------ |
-| HU01                    | Consultar catalogo albumes | Como usuario visitante quiero ver el catálogo de los albumes registrados para escoger los que mas me interesan | Davida                 |
+| HU01                    | Consultar catalogo albumes | Como usuario visitante quiero ver el catálogo de los albumes registrados para escoger los que mas me interesan | David                 |
 | HU02                | Consultar información detallada de un álbum     | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el         | David |
 | HU07  | Crear Album | Como coleccionista quiero crear un álbum en la aplicación para administrarlo posteriormente | Benito |
 | HU10       | Agregar artistas favoritos |  Como colecciones quiero agreagar mis artistas favoritas para que los demas usuarios conoscan mis gustos musicales                      | Benito  |
