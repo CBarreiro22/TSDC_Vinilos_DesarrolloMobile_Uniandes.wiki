@@ -10,3 +10,5 @@
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint2)
 # Sprint3
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint3)
+# Seguimiento y control
+* [videos]()
