@@ -7,7 +7,7 @@
 * [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint1
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint1)
-* [Video de reuniones Iteracion1]()
+* [Video de reuniones Iteracion1](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
 # Sprint2
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint2)
 # Sprint3
