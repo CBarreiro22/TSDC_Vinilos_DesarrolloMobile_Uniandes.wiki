@@ -14,6 +14,7 @@
 </td>
 <td>Consultar catalogo albumes</td>
 <td>
+3
 </td>
 <td>
 <a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu01">TareasHU01</a>
@@ -26,6 +27,7 @@
 </td>
 <td>Crear Album</td>
 <td>
+5
 </td>
 <td>
 <a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu07">TareasHU07</a>
