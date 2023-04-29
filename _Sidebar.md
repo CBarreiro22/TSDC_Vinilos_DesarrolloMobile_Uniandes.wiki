@@ -10,7 +10,7 @@
 * [Video de reuniones Iteracion1](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
 * [Arquitectura]()
 * [Plan de pruebas]()
-* [Reuniones]()
+* [Reuniones](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
 # Sprint2
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint2)
 # Sprint3
