@@ -4,8 +4,11 @@ En este repositorio se va ha desarrollar la actividad planteada en la maestria M
 
 <hr>
 <h2> Primera Iteracion</h2>
+
 Para la primera iteracion se desarrollaron las siguientes historias de usuario
 
+
+<hr>
 
 <div align="center">
 
