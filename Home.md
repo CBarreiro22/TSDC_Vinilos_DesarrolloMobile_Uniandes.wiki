@@ -5,7 +5,12 @@ En este repositorio se va ha desarrollar la actividad planteada en la maestria M
 <hr>
 <h2> Primera Iteracion</h2>
 
-Para la primera iteracion se desarrollaron las siguientes historias de usuario
+Para la primera iteracion se desarrollaron las siguientes historias de usuario.
+
+| Identificador                  | Nombre                      | Descripcion                             |
+| ------------------------------ | --------------------------- | ------------------------------- |------------------------------ |
+| [HU01](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_01) | Consultar catalogo albumes | Como usuario visitante quiero ver el catálogo de los albumes registrados para escoger los que mas me interesan |
+| [HU07](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_07)  | Crear Album | Como coleccionista quiero crear un álbum en la aplicación para administrarlo posteriormente | 
 
 
 <hr>
