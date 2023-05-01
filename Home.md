@@ -13,6 +13,12 @@ Para la primera iteracion se desarrollaron las siguientes historias de usuario.
 | [HU07](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_07)  | Crear Album | Como coleccionista quiero crear un álbum en la aplicación para administrarlo posteriormente | 
 
 
+https://user-images.githubusercontent.com/111206402/235383952-8c1e98a8-7d29-43a6-8fea-76ab1f7641ba.mp4
+
+
+
+
+
 <hr>
 
 <div align="center">
