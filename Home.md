@@ -2,6 +2,10 @@
 
 En este repositorio se va ha desarrollar la actividad planteada en la maestria MISO de la Universidad de los Andes, para la materia de desarrollo mobile
 
+<hr>
+<h2> Primera Iteracion</h2>
+Para la primera iteracion se desarrollaron las siguientes historias de usuario
+
 
 <div align="center">
 
