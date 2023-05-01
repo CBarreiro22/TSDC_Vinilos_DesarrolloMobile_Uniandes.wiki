@@ -11,3 +11,7 @@
 https://user-images.githubusercontent.com/111206402/233893230-378c041b-63c5-4c49-9a82-b2fb09461206.mp4
 
 ### Semana del 24 al 30 de abril
+
+### Reunión 29 de Abril
+[Reunion de equipo](https://uniandes-my.sharepoint.com/:v:/g/personal/i_oliva_uniandes_edu_co/ETs4KgETkLlOlQgaC-HAuUcBDx5gSLed_3oM7zRx8clIOQ?e=qFroDC)
+
