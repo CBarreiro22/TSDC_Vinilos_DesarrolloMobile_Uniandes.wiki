@@ -5,3 +5,5 @@ Las pruebas exploratorias lo podra encontrar dentro del repositorio dentro de la
 
 
 ### Plan de pruebas
+[Enlace](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/files/11362981/Plan_pruebas.pdf)
+a documento Plan de Pruebas.
