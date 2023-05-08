@@ -14,6 +14,7 @@
 </td>
 <td>Consultar información detallada de un álbum</td>
 <td>
+3
 </td>
 <td>
 <a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu02">TareasHU02</a>
@@ -26,6 +27,7 @@
 </td>
 <td>Consultar el listado de Artistas</td>
 <td>
+3
 </td>
 <td>
 <a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu03">TareasHU03</a>
@@ -38,6 +40,7 @@
 </td>
 <td>Agregar artistas favoritos</td>
 <td>
+5
 </td>
 <td>
 <a href="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/tareas_hu10">TareasHU10</a>
