@@ -16,6 +16,6 @@ https://user-images.githubusercontent.com/111206402/233893287-7d088b0f-118b-43b5
 
 https://user-images.githubusercontent.com/111206402/236724746-41af7eb0-dabb-4422-b5c8-faee8da2aeb9.mp4
 
-[Link MIRO](hhttps://miro.com/app/board/uXjVMLIeejk=/)
+[Link MIRO](https://miro.com/app/board/uXjVMLIeejk=/)
 
 
