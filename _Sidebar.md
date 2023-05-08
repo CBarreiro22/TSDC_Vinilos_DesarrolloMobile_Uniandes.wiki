@@ -11,8 +11,8 @@
 * [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
 * [Reuniones](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
 * [APKSprint1](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/blob/main/apks/Sprint1/viniloSPrint1.apk)
+* [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint2
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint2)
-* [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint3
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint3)
