@@ -14,5 +14,8 @@
 * [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint2
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint2)
+* [Arquitectura](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Arquitectura)
+* [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
+* [Perfilamiento con la APP](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
 # Sprint3
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint3)
