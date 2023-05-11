@@ -25,8 +25,12 @@ https://user-images.githubusercontent.com/111206402/235383952-8c1e98a8-7d29-43a6
 
 | Identificador                  | Nombre                      | Descripcion                             |
 | ------------------------------ | --------------------------- | ------------------------------- |
-| [HU01](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_01) | Consultar catalogo albumes | Como usuario visitante quiero ver el catálogo de los albumes registrados para escoger los que mas me interesan |
-| [HU07](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_07)  | Crear Album | Como coleccionista quiero crear un álbum en la aplicación para administrarlo posteriormente | 
+| [HU02](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_02)                | Consultar información detallada de un álbum     | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el         |
+| [HU10](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_10)       | Agregar artistas favoritos |  Como colecciones quiero agregar mis artistas favoritas para que los demás usuarios conozcan mis gustos musicales                      |
+| [HU03](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_03)          | Consultar el listado de Artistas    | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan                  |
+
+
+<hr>
 
 <div align="center">
 
