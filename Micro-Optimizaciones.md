@@ -1,6 +1,7 @@
 # Al ejecutar Inspect Code, no aparece errores como tal pero si warnings de importancia.
 
-<img width="577" alt="Captura de pantalla 2023-05-13 a la(s) 12 03 34 a m" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111303095/7d26bd25-f3dc-4b99-b711-1b2ff7ae89b6">
+<img width="643" alt="Captura de pantalla 2023-05-13 a la(s) 12 37 40 a m" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111303095/ad779827-903c-489e-991c-a0c02b28630a">
+
 
 # 1. Migration:
 
