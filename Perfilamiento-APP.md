@@ -7,3 +7,9 @@ A continuación se va a realizar las pruebas de perfilamiento en tres dispositiv
 </div>
 
 ### Antes
+
+### Después
+
+
+2. Moto G5
+
