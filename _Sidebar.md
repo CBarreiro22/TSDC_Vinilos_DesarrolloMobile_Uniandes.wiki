@@ -17,7 +17,7 @@
 * [Reuniones](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
 * [Arquitectura](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Arquitectura)
 * [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
-* [Perfilamiento con la APP]()
+* [Perfilamiento con la APP](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Perfilamiento-APP)
 * [MicroOptimizaciones Realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones)
 * [APKSprint2]()
 # Sprint3
