@@ -20,5 +20,6 @@ Para esta iteración se ejecutó pruebas en espresso en la cual se corren de la 
 
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/95390927-1727-4a22-bded-22c753e02f3b)
 
+### Plan de pruebas
 
 
