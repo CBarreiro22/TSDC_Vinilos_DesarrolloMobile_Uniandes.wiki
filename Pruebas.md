@@ -12,3 +12,13 @@ a documento Plan de Pruebas.
 <hr>
 
 ## Interacción 2
+
+Para esta iteración se ejecutó pruebas en espresso en la cual se corren de la siguiente manera:
+![Test](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/18b5d10a-ab3b-41f2-9393-b542eee09da0)
+
+<hr>
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/95390927-1727-4a22-bded-22c753e02f3b)
+
+
+
