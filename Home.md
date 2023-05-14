@@ -30,9 +30,10 @@ https://user-images.githubusercontent.com/111206402/235383952-8c1e98a8-7d29-43a6
 | [HU03](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_03)          | Consultar el listado de Artistas    | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan                  |
 
 
+<div align="center">
 ![Peek 2023-05-13 19-11](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/88a3c0a8-3899-4588-96da-49b356c6a6cd)
 
-
+</div>
 
 <hr>
 
