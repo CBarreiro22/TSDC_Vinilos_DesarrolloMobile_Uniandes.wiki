@@ -24,6 +24,9 @@ https://user-images.githubusercontent.com/111206402/233893230-378c041b-63c5-4c49
 
 https://user-images.githubusercontent.com/111206402/236725074-152b42be-6aa0-41d8-a53c-904c2c54cd4f.mp4
 
+### Semana del 8 al 14 de mayo
+
+https://uniandes-my.sharepoint.com/:v:/g/personal/i_oliva_uniandes_edu_co/EWoPSH0aRLBIgITw2D6yvYEBcxYmZvbvEUX0-gfkofVFuA?e=81wnSY
 
 
 
