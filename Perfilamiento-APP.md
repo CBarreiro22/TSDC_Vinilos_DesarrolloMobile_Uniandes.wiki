@@ -18,9 +18,10 @@ Características
 </td>
 <td>
 <ul>
-<li>Android:</li>
-<li></li>
-<li></li>
+<li>Android: 9 PKQ1.180904001</li>
+<li>RAM 4.00 GB</li>
+<li>CPU Octa-core Max 1.80 GHz</li>
+<li>Versión del núcleo 4.4.153-perf+</li>
 </ul>
 
 </td>
@@ -44,8 +45,38 @@ Características
 ## 2. Moto G5
 
 <div align="center">
+<table width="100%">
+<tr>
+<td width="50%">
+Dispositivo
+</td>
+<td width="50%">
+Características
+</td>
+</tr>
+<tr>
+<td align="center">
 <img width="200px" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/68a2001f-1bfa-44d3-9d4b-ac844d7f4e4e">
+</td>
+<td>
+<ul>
+<li>Android: 8.1.0</li>
+<li>
+Hardware information:
+<ul>
+<li>RAM Size: 2 GB</li>
+<li>Display: 1920x1080 </li>
+<li>ROM size: 32 GB </li>
+</ul>
+</li>
+<li>Kernel version: 3.18.71-perf-g6fc7aba(gcc version 4.8 (GCC))</li>
+</ul>
+
+</td>
+</tr>
+</table>
 </div>
+
 
 ### Antes (Sin interactuar, solo teniendo abierta la aplicación)
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/0aea47c3-fde0-43e0-8ebb-31818b6a9c8f)
