@@ -20,6 +20,7 @@
 * [Perfilamiento con la APP](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Perfilamiento-APP)
 * [MicroOptimizaciones Realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones)
 * [APKSprint2](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/releases/download/v1.1-Iteracion2/viniloSprint2.apk)
+* [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint3
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint3)
 * [Reunion Sprint3 15 - 21 nayo](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7c3f134e-a844-44a8-976d-3874e93dd0e8)
