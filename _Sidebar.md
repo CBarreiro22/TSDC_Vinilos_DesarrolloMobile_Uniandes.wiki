@@ -3,7 +3,7 @@
 * [Listado HU](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Listado_HU)
 * [Backlog del producto](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Backlog_Producto)
 * [Reuniones](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/videos)
-* [Diseño UI](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Dise%C3%B1o-UI)
+* [Diseño UI](https://marvelapp.com/prototype/ede5h8i)
 * [Retrospectiva](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Retrospectiva)
 # Sprint1
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint1)
