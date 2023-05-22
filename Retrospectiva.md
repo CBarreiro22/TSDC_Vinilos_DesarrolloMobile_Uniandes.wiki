@@ -12,10 +12,20 @@ https://user-images.githubusercontent.com/111206402/233893287-7d088b0f-118b-43b5
 
 <hr>
 
-## Retrospectiva Sprint 1
+## Retrospectiva, Sprint 1
 
 https://user-images.githubusercontent.com/111206402/236724746-41af7eb0-dabb-4422-b5c8-faee8da2aeb9.mp4
 
 [Link MIRO](https://miro.com/app/board/uXjVMLIeejk=/)
+
+## Retrospectiva, Sprint 2
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/9a29a6aa-7689-4510-b7fb-b9f0aa866bc4
+
+
+## Retrospectiva, Sprint 2
+
+
+
 
 
