@@ -26,7 +26,7 @@
 # Sprint3
 * [Historias de Usuario Backlog](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_Backlog_Sprint3)
 * [Reunion Sprint3 15 - 21 nayo](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7c3f134e-a844-44a8-976d-3874e93dd0e8)
-* [Analisis de accesibilidad](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/9f38002e-cb8b-409c-84d6-39be4bb85994)
+* [Analisis de accesibilidad]()
 * [Perfilamiento APP]()
 * [Micro Optimisaciones realizadas]()
 * [Plan de pruebas]()
