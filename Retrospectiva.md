@@ -25,6 +25,11 @@ https://user-images.githubusercontent.com/111206402/236724746-41af7eb0-dabb-4422
 
 https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/9a29a6aa-7689-4510-b7fb-b9f0aa866bc4
 
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/bbd1993c-1e33-42a7-99ba-e369d3e198b3)
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/958825ef-7885-44e3-822d-0e87103e2ac6)
+
+
+[LInk MIro](https://miro.com/app/board/uXjVMGxkXLM=/)
 
 
 
