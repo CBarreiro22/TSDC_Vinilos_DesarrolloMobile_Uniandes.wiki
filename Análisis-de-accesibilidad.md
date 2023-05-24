@@ -41,4 +41,25 @@ Donde nos indica:
 * **Text contrast:** Solicita actualizar el constraste radio de 3.74:1 a 4.50:1
 * **Item Description** MUltiples item tienen la misma descripción
 
+### Soluciuon
+Para solucionarlo se procedio a cambiar los colores de contraste logrando un contraste de 6.58
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/cc120850-2a23-478a-9adc-302d22d3d07a)
+
+Para el segundo punto de item description se procedió a cambiar el label, esto con el motivo de que el string utilizado en ese label estaba siendo utilizado en los iconos de abajo. El cambio quedo de la siguiente forma:
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/93d38683-50bd-4628-890a-b375771309ae)
+
+<hr>
+
+Ahora, analizando en la parte inferior donde se encuentran los iconos, nos encontramos que hay problemas de accesibilidad por contraste, como se muestra a continuación:
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/d5bee6eb-d2e8-48fa-a8d6-8bc0059c2539)
+
+### Solución
+
+Para solucionar se procedió a dejar los colores de la siguiente forma, donde al realizarlo nuevamente por la aplicación ya no marca la advertencia
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/cbe65265-62e4-4120-97d1-d9e18878d012)
+
+
 
