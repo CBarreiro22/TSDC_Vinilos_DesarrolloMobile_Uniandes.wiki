@@ -36,5 +36,5 @@ Al revisar el tirulo de álbum se tiene:
 </div>
 
 Donde nos indica:
-* Test contrast
+* Text contrast
 
