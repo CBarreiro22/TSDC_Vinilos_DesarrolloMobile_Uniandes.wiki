@@ -36,5 +36,7 @@ Al revisar el tirulo de álbum se tiene:
 </div>
 
 Donde nos indica:
-* Text contrast
+* **Text contrast:** Solicita actualizar el constraste radio de 3.74:1 a 4.50:1
+* **Item Description** MUltiples item tienen la misma descripción
+
 
