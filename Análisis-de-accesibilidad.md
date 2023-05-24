@@ -61,5 +61,17 @@ Para solucionar se procedió a dejar los colores de la siguiente forma, donde al
 
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/cbe65265-62e4-4120-97d1-d9e18878d012)
 
+<hr>
 
+Ahora mirando el boton se tiene:
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/a5c3f3f6-6517-48bb-8a42-1cdce3801e90)
+
+### Solución
+
+Para proceder a solucionar esto, se procedió a cambiar el color del botón con tal de cumplir con el contraste
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/0da6dceb-c035-4f12-8463-517d61f46b4b)
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/be87c8ce-9709-4675-b057-604f9615699e)
 
