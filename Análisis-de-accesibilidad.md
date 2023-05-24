@@ -26,3 +26,15 @@ Al validar en la sección de lista de Álbumes evidenciamos las siguientes indic
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/d84aff7d-b548-4b7b-86e6-30775fae745a)
 
 </div>
+
+Al revisar el tirulo de álbum se tiene:
+
+<div align="center">
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/0378360d-579c-4040-8562-6b06acefa2f5)
+
+</div>
+
+Donde nos indica:
+* Test contrast
+
