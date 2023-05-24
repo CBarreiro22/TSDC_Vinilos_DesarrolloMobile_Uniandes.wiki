@@ -27,6 +27,8 @@ Al validar en la sección de lista de Álbumes evidenciamos las siguientes indic
 
 </div>
 
+<hr>
+
 Al revisar el tirulo de álbum se tiene:
 
 <div align="center">
