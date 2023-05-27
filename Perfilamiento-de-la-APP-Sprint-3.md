@@ -1,4 +1,37 @@
 A continuación se va a analizar el comportamiento que se tiene vara distintos dispositivos, cuál es su comportamiento con el sistema:
 
+## 1. Moto G5
 
+<div align="center">
+<table width="100%">
+<tr>
+<td width="50%">
+Dispositivo
+</td>
+<td width="50%">
+Características
+</td>
+</tr>
+<tr>
+<td align="center">
+<img width="200px" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/68a2001f-1bfa-44d3-9d4b-ac844d7f4e4e">
+</td>
+<td>
+<ul>
+<li>Android: 8.1.0</li>
+<li>
+Hardware information:
+<ul>
+<li>RAM Size: 2 GB</li>
+<li>Display: 1920x1080 </li>
+<li>ROM size: 32 GB </li>
+</ul>
+</li>
+<li>Kernel version: 3.18.71-perf-g6fc7aba(gcc version 4.8 (GCC))</li>
+</ul>
+
+</td>
+</tr>
+</table>
+</div>
 
