@@ -13,3 +13,6 @@ Para solucionar esto reportado se procedió a eliminar todas las importaciones q
 
 3. Button should be borderless
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/dc0c8582-ecd1-4aaf-bf5b-f52911ad0d68)
+
+
+Esto fue solucionado agregando <code> style="?android:attr/buttonBarButtonStyle"</code> a cada uno de los botones
