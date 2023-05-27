@@ -28,7 +28,7 @@
 * [Reunión Sprint-3 (15 - 21 mayo)](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7c3f134e-a844-44a8-976d-3874e93dd0e8)
 * [Análisis de accesibilidad](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/An%C3%A1lisis-de-accesibilidad)
 * [Perfilamiento APP](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Perfilamiento-de-la-APP-Sprint-3)
-* [Micro Optimizaciones realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones-Realizadas-Sprint-3)
+* [Micro Optimizaciones realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones-Realizadas-Sprint-3-)
 * [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
 * [Arquitectura]()
 
