@@ -16,3 +16,8 @@ Para solucionar esto reportado se procedió a eliminar todas las importaciones q
 
 
 Esto fue solucionado agregando <code> style="?android:attr/buttonBarButtonStyle"</code> a cada uno de los botones
+
+4. Missing autohill
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/6136b837-09ae-4b3e-9860-21428b107156)
+
+Para solucionar esto se agrega <code> android:autofillHints="text"</code> a cada texto
