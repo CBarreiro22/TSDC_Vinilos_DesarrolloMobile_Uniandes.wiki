@@ -31,4 +31,5 @@
 * [Micro Optimizaciones realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones-Realizadas-Sprint-3-)
 * [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
 * [Arquitectura]()
+* [BurdownChar]()
 
