@@ -7,3 +7,11 @@ Para las buenas prácticas de accesibilidad, dado el reporte recibido por Access
 
 ### Memoria
 Para el consumo de memoria se eliminaron variables innecesarias, asignaciones en ciclos y evitar llamados a librerías, archivos que no se estaban utilizando a lo largo del ciclo de vida de la clase. De igual forma se implementó el uso de cache sobre las listas de álbumes, para evitar los llamados repetitivos al servicio de backend.
+
+Dentro del documento de plan de pruebas encontraras:
+
+* Plan de de pruebas que se realizo
+* Microoptimizaciones que se realizaron en el código
+* el perfilamiento que se realizo en la aplicación
+* Analisis de accesibikidad
+* Reporte del firebase
