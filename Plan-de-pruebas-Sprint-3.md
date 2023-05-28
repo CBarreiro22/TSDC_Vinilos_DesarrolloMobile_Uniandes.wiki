@@ -37,6 +37,9 @@ Dentro del documento de plan de pruebas encontraras:
 * Analisis de accesibikidad
 * Reporte del firebase
 
+[Plan_pruebas_final](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/files/11585373/Plan_pruebas_final.pdf)
+
+
 # Pruebas de reconocimiento con Monkey
 * Prueba realizada con 500 iteraciones
 
