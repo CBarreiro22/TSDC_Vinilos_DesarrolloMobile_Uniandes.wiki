@@ -37,6 +37,8 @@ Dentro del documento de plan de pruebas encontraras:
 * Analisis de accesibikidad
 * Reporte del firebase
 
+### Descarga documento Plan de pruebas
+
 [Plan_pruebas_final](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/files/11585373/Plan_pruebas_final.pdf)
 
 
