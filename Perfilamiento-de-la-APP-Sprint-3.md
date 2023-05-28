@@ -43,7 +43,8 @@ Hardware information:
 
 ### RAM
 
-![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7f220e45-7a4b-4fdc-868b-aec0dba05050)
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/85b069df-b2e0-4d30-b510-c45084f6b315)
+
 
 ### Energy
 
