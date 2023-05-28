@@ -37,7 +37,7 @@ Dentro del documento de plan de pruebas encontraras:
 * Analisis de accesibikidad
 * Reporte del firebase
 
-# Pruebas de reconocimiento con expresso
+# Pruebas de reconocimiento con Monkey
 * Prueba realizada con 500 iteraciones
 
 <code>adb shell monkey -p com.andes.vinilos -v 500</code>
