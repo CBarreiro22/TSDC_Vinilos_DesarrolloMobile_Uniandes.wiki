@@ -36,3 +36,43 @@ Dentro del documento de plan de pruebas encontraras:
 * el perfilamiento que se realizo en la aplicación
 * Analisis de accesibikidad
 * Reporte del firebase
+
+# Pruebas de reconocimiento con expresso
+* Prueba realizada con 500 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 500</code>
+
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/eef5ca7a-cac3-4df9-915b-95037155b19f
+
+
+
+* Prueba realizada con 800 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 800</code>
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/87f55895-cd98-4575-a805-3bd9509912cb
+
+* Prueba realizada con 1500 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 1500</code>
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/dfbcc1dd-0884-4c5e-bfb3-8a7ab0fa19fe
+
+* Prueba realizada con 2000 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 2000</code>
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/b0f6dea5-45e6-4b9d-91c7-96c30d0ea935
+
+
+
+* Prueba realizada con 3000 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 3000</code>
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/593e0890-6193-4ee3-ae1f-a3733c567ce6
+
+
+
+
