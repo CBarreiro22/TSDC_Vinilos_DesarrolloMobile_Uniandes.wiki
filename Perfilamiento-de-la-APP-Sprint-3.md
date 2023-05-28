@@ -79,3 +79,13 @@ Metrica | Valor | Comentario
 CPU | Menor 6% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
 RAM | 97.5MB | Se mevidencia que esta consume mas que las otras pero no cubre mas del 70% de la memoria del celular
 Energy | Light | El consumo de energia es bajo
+
+## Revision de detalles de artistas
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/6e5794a9-d5cd-4c87-8b12-e7686325252d)
+
+Metrica | Valor | Comentario
+-- | -- | --
+CPU | Menor 6% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
+RAM | 97.5MB | Se mevidencia que esta consume mas que las otras pero no cubre mas del 70% de la memoria del celular
+Energy | Light | El consumo de energia es bajo
