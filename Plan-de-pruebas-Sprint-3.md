@@ -74,5 +74,12 @@ https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111
 https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/593e0890-6193-4ee3-ae1f-a3733c567ce6
 
 
+* Prueba realizada con 5000 iteraciones
+
+<code>adb shell monkey -p com.andes.vinilos -v 5000</code>
+
+https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/e35d21ca-6d6c-4b69-93ad-f65be78f2109
+
+
 
 
