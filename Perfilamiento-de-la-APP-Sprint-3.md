@@ -65,6 +65,6 @@ Energy | Light | El consumo de energia es bajo
 
 Metrica | Valor | Comentario
 -- | -- | --
-CPU | Menor 18% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
-RAM | 70MB | Utiliza muy poca ram la actividad
+CPU | Menor 9% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
+RAM | 78.2MB | Utiliza muy poca ram la actividad
 Energy | Light | El consumo de energia es bajo
