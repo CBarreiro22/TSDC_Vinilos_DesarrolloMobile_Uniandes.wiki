@@ -45,4 +45,7 @@ Hardware information:
 
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7f220e45-7a4b-4fdc-868b-aec0dba05050)
 
+### Energy
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/2362e373-7db2-4456-8aa1-ae7fb1143048)
 
