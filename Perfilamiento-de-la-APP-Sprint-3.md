@@ -99,3 +99,14 @@ Metrica | Valor | Comentario
 CPU | Menor 4% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
 RAM | 78.9MB | Es un nivel bajo de consumo de memoria ram
 Energy | Light | El consumo de energia es bajo
+
+### Agregar premio
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/5f1637c5-733e-4651-acba-5f9c8eb5b704)
+
+Metrica | Valor | Comentario
+-- | -- | --
+CPU | Menor 4% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
+RAM | 78.9MB | Es un nivel bajo de consumo de memoria ram
+Energy | Light | El consumo de energia es bajo
+
