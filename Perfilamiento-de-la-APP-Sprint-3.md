@@ -35,3 +35,14 @@ Hardware information:
 </table>
 </div>
 
+## Consulta de Albumes
+
+## CPU
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/f5382ddd-2823-4d20-9e95-f73efa11fe57)
+
+
+### RAM
+
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/7f220e45-7a4b-4fdc-868b-aec0dba05050)
+
+
