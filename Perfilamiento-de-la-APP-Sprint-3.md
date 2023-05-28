@@ -58,4 +58,10 @@ CPU | Menor 18% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al
 RAM | 70MB | Utiliza muy poca ram la actividad
 Energy | Light | El consumo de energia es bajo
 
+## Consulta de Artistas
+
+### CPU
+
+### MEMORIA
+![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/6f2bbcf7-30bd-4903-a852-ac8b8128b3f1)
 
