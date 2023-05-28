@@ -86,6 +86,6 @@ Energy | Light | El consumo de energia es bajo
 
 Metrica | Valor | Comentario
 -- | -- | --
-CPU | Menor 6% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
-RAM | 97.5MB | Se mevidencia que esta consume mas que las otras pero no cubre mas del 70% de la memoria del celular
+CPU | Menor 5% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
+RAM | 76MB | Es un nivel bajo de consumo de memoria ram
 Energy | Light | El consumo de energia es bajo
