@@ -50,3 +50,12 @@ Hardware information:
 
 ![image](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/2362e373-7db2-4456-8aa1-ae7fb1143048)
 
+### Resultados
+
+Metrica | Valor | Comentario
+-- | -- | --
+CPU | Menor 18% | No hace uso intensivo de la CPU, Solo consume cpu al entrar al listado de albumes o al consultar 1 en particular
+RAM | 70MB | Utiliza muy poca ram la actividad
+Energy | Light | El consumo de energia es bajo
+
+
