@@ -29,7 +29,7 @@
 * [Análisis de accesibilidad](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/An%C3%A1lisis-de-accesibilidad)
 * [Perfilamiento APP](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Perfilamiento-de-la-APP-Sprint-3)
 * [Micro Optimizaciones realizadas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Micro-Optimizaciones-Realizadas-Sprint-3-)
-* [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Pruebas)
+* [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Plan-de-pruebas-Sprint-3)
 * [Arquitectura]()
 * [BurdownChart](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/97a53666-0e32-4a47-9ae0-a0c87c2f7b7a)
 
