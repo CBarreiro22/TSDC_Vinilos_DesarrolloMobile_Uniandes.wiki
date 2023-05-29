@@ -60,6 +60,8 @@ Para esta tercera adicional de las mencionadas se realizan las siguientes HU
 | [HU04](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_04)          | Consultar la informacion detallada del artista    | Como usuario visitante quiero ver el detalle de un artista para ampliar información sobre él |
 | [HU13](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_13)          |  Crear premios   | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas                       |
 | [HU14](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/HU_14)          |  Agregar premios a un artista  | Como coleccionista quiero agregar premios a un artista para actualizar su información                       |
+
+![FInal](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/1da8fa4a-5f89-48ec-a642-64921a5122b4)
 <hr>
 
 <div align="center">
