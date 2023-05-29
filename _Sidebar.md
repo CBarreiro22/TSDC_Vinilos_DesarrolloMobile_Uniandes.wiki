@@ -33,5 +33,5 @@
 * [Plan de pruebas](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Plan-de-pruebas-Sprint-3)
 * [Arquitectura](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/wiki/Arquitectura)
 * [BurdownChart](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/97a53666-0e32-4a47-9ae0-a0c87c2f7b7a)
-* [apkSprint3]()
+* [apkSprint3](https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/releases/download/v3.0.0-Iteracion3/app-viinilos-Sprint3.apk)
 
