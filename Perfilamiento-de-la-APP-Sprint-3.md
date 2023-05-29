@@ -14,7 +14,7 @@ Características
 </tr>
 <tr>
 <td align="center">
-<img width="200px" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/68a2001f-1bfa-44d3-9d4b-ac844d7f4e4e">
+<img width="200px" src="https://github.com/CBarreiro22/TSDC_Vinilos_DesarrolloMobile_Uniandes/assets/111206402/3ab61739-f6d2-456d-80b7-98aa4d790d73">
 </td>
 <td>
 <ul>
